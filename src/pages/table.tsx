@@ -45,9 +45,11 @@ const TablePage = () => {
           </TableBody>
         </Table>
       )}
-      <div className="text-green-400 pt-5">
-        Общее число записей: {data.total}
-      </div>
+      {data ? (
+        <div className="text-green-400 pt-5">
+          Общее число записей: {data?.total}
+        </div>
+      ) : null}
     </div>
   );
 };
